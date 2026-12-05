@@ -1,0 +1,516 @@
+county,office,district,party,candidate,votes
+Adams,U.S. House,2,IND,Bennie Foster,162
+Adams,U.S. House,2,DEM,Bennie G. Thompson,6251
+Adams,U.S. House,2,REP,Ron Eller,3455
+Adams,U.S. Senate,,REP,Cindy Hyde-Smith,3462
+Adams,U.S. Senate,,DEM,Scott Colom,6277
+Adams,U.S. Senate,,IND,Ty Pinkins,134
+Alcorn,U.S. House,1,DEM,Cliff Johnson,2328
+Alcorn,U.S. House,1,LIB,Johnny Baucom,136
+Alcorn,U.S. House,1,REP,Trent Kelly,8675
+Alcorn,U.S. Senate,,REP,Cindy Hyde-Smith,8436
+Alcorn,U.S. Senate,,DEM,Scott Colom,2540
+Alcorn,U.S. Senate,,IND,Ty Pinkins,195
+Amite,U.S. House,2,IND,Bennie Foster,70
+Amite,U.S. House,2,DEM,Bennie G. Thompson,2141
+Amite,U.S. House,2,REP,Ron Eller,3044
+Amite,U.S. Senate,,REP,Cindy Hyde-Smith,3025
+Amite,U.S. Senate,,DEM,Scott Colom,2142
+Amite,U.S. Senate,,IND,Ty Pinkins,92
+Attala,U.S. House,2,IND,Bennie Foster,113
+Attala,U.S. House,2,DEM,Bennie G. Thompson,2896
+Attala,U.S. House,2,REP,Ron Eller,3040
+Attala,U.S. Senate,,REP,Cindy Hyde-Smith,3045
+Attala,U.S. Senate,,DEM,Scott Colom,2920
+Attala,U.S. Senate,,IND,Ty Pinkins,96
+Benton,U.S. House,1,DEM,Cliff Johnson,1217
+Benton,U.S. House,1,LIB,Johnny Baucom,31
+Benton,U.S. House,1,REP,Trent Kelly,1564
+Benton,U.S. Senate,,REP,Cindy Hyde-Smith,1493
+Benton,U.S. Senate,,DEM,Scott Colom,1265
+Benton,U.S. Senate,,IND,Ty Pinkins,64
+Bolivar,U.S. House,2,IND,Bennie Foster,199
+Bolivar,U.S. House,2,DEM,Bennie G. Thompson,7022
+Bolivar,U.S. House,2,REP,Ron Eller,2916
+Bolivar,U.S. Senate,,REP,Cindy Hyde-Smith,2918
+Bolivar,U.S. Senate,,DEM,Scott Colom,7120
+Bolivar,U.S. Senate,,IND,Ty Pinkins,110
+Calhoun,U.S. House,1,DEM,Cliff Johnson,1522
+Calhoun,U.S. House,1,LIB,Johnny Baucom,63
+Calhoun,U.S. House,1,REP,Trent Kelly,3021
+Calhoun,U.S. Senate,,REP,Cindy Hyde-Smith,2885
+Calhoun,U.S. Senate,,DEM,Scott Colom,1648
+Calhoun,U.S. Senate,,IND,Ty Pinkins,84
+Carroll,U.S. House,2,IND,Bennie Foster,61
+Carroll,U.S. House,2,DEM,Bennie G. Thompson,1475
+Carroll,U.S. House,2,REP,Ron Eller,2546
+Carroll,U.S. Senate,,REP,Cindy Hyde-Smith,2526
+Carroll,U.S. Senate,,DEM,Scott Colom,1512
+Carroll,U.S. Senate,,IND,Ty Pinkins,52
+Chickasaw,U.S. House,1,DEM,Cliff Johnson,3272
+Chickasaw,U.S. House,1,LIB,Johnny Baucom,85
+Chickasaw,U.S. House,1,REP,Trent Kelly,3046
+Chickasaw,U.S. Senate,,REP,Cindy Hyde-Smith,2896
+Chickasaw,U.S. Senate,,DEM,Scott Colom,3468
+Chickasaw,U.S. Senate,,IND,Ty Pinkins,88
+Choctaw,U.S. House,1,DEM,Cliff Johnson,955
+Choctaw,U.S. House,1,LIB,Johnny Baucom,56
+Choctaw,U.S. House,1,REP,Trent Kelly,2026
+Choctaw,U.S. Senate,,REP,Cindy Hyde-Smith,1964
+Choctaw,U.S. Senate,,DEM,Scott Colom,1033
+Choctaw,U.S. Senate,,IND,Ty Pinkins,58
+Claiborne,U.S. House,2,IND,Bennie Foster,60
+Claiborne,U.S. House,2,DEM,Bennie G. Thompson,2917
+Claiborne,U.S. House,2,REP,Ron Eller,352
+Claiborne,U.S. Senate,,REP,Cindy Hyde-Smith,385
+Claiborne,U.S. Senate,,DEM,Scott Colom,2915
+Claiborne,U.S. Senate,,IND,Ty Pinkins,36
+Clarke,U.S. House,3,LIB,Erik Kiehle,52
+Clarke,U.S. House,3,DEM,Michael A. Chiaradio,2310
+Clarke,U.S. House,3,REP,Michael Guest,3305
+Clarke,U.S. Senate,,REP,Cindy Hyde-Smith,3135
+Clarke,U.S. Senate,,DEM,Scott Colom,2414
+Clarke,U.S. Senate,,IND,Ty Pinkins,130
+Clay,U.S. House,1,DEM,Cliff Johnson,5462
+Clay,U.S. House,1,LIB,Johnny Baucom,146
+Clay,U.S. House,1,REP,Trent Kelly,3005
+Clay,U.S. Senate,,REP,Cindy Hyde-Smith,2813
+Clay,U.S. Senate,,DEM,Scott Colom,5809
+Clay,U.S. Senate,,IND,Ty Pinkins,77
+Coahoma,U.S. House,2,IND,Bennie Foster,115
+Coahoma,U.S. House,2,DEM,Bennie G. Thompson,4808
+Coahoma,U.S. House,2,REP,Ron Eller,1244
+Coahoma,U.S. Senate,,REP,Cindy Hyde-Smith,1288
+Coahoma,U.S. Senate,,DEM,Scott Colom,4835
+Coahoma,U.S. Senate,,IND,Ty Pinkins,53
+Copiah,U.S. House,2,IND,Bennie Foster,225
+Copiah,U.S. House,2,DEM,Bennie G. Thompson,5578
+Copiah,U.S. House,2,REP,Ron Eller,4182
+Copiah,U.S. Senate,,REP,Cindy Hyde-Smith,4209
+Copiah,U.S. Senate,,DEM,Scott Colom,5620
+Copiah,U.S. Senate,,IND,Ty Pinkins,174
+Covington,U.S. House,3,LIB,Erik Kiehle,92
+Covington,U.S. House,3,DEM,Michael A. Chiaradio,2762
+Covington,U.S. House,3,REP,Michael Guest,4033
+Covington,U.S. Senate,,REP,Cindy Hyde-Smith,3766
+Covington,U.S. Senate,,DEM,Scott Colom,2913
+Covington,U.S. Senate,,IND,Ty Pinkins,220
+DeSoto,U.S. House,1,DEM,Cliff Johnson,28421
+DeSoto,U.S. House,1,LIB,Johnny Baucom,872
+DeSoto,U.S. House,1,REP,Trent Kelly,26343
+DeSoto,U.S. Senate,,REP,Cindy Hyde-Smith,25128
+DeSoto,U.S. Senate,,DEM,Scott Colom,29266
+DeSoto,U.S. Senate,,IND,Ty Pinkins,1336
+Forrest,U.S. House,4,IND,Carl Boyanton,703
+Forrest,U.S. House,4,DEM,Jeffrey Hulum III,11281
+Forrest,U.S. House,4,REP,Mike Ezell,10911
+Forrest,U.S. Senate,,REP,Cindy Hyde-Smith,9974
+Forrest,U.S. Senate,,DEM,Scott Colom,12392
+Forrest,U.S. Senate,,IND,Ty Pinkins,635
+Franklin,U.S. House,2,IND,Bennie Foster,70
+Franklin,U.S. House,2,DEM,Bennie G. Thompson,1238
+Franklin,U.S. House,2,REP,Ron Eller,2000
+Franklin,U.S. Senate,,REP,Cindy Hyde-Smith,2019
+Franklin,U.S. Senate,,DEM,Scott Colom,1249
+Franklin,U.S. Senate,,IND,Ty Pinkins,50
+George,U.S. House,4,IND,Carl Boyanton,159
+George,U.S. House,4,DEM,Jeffrey Hulum III,976
+George,U.S. House,4,REP,Mike Ezell,5743
+George,U.S. Senate,,REP,Cindy Hyde-Smith,5477
+George,U.S. Senate,,DEM,Scott Colom,1140
+George,U.S. Senate,,IND,Ty Pinkins,250
+Greene,U.S. House,4,IND,Carl Boyanton,64
+Greene,U.S. House,4,DEM,Jeffrey Hulum III,729
+Greene,U.S. House,4,REP,Mike Ezell,2752
+Greene,U.S. Senate,,REP,Cindy Hyde-Smith,2607
+Greene,U.S. Senate,,DEM,Scott Colom,811
+Greene,U.S. Senate,,IND,Ty Pinkins,128
+Grenada,U.S. House,2,IND,Bennie Foster,134
+Grenada,U.S. House,2,DEM,Bennie G. Thompson,3917
+Grenada,U.S. House,2,REP,Ron Eller,3684
+Grenada,U.S. Senate,,REP,Cindy Hyde-Smith,3641
+Grenada,U.S. Senate,,DEM,Scott Colom,3988
+Grenada,U.S. Senate,,IND,Ty Pinkins,110
+Hancock,U.S. House,4,IND,Carl Boyanton,899
+Hancock,U.S. House,4,DEM,Jeffrey Hulum III,3845
+Hancock,U.S. House,4,REP,Mike Ezell,11979
+Hancock,U.S. Senate,,REP,Cindy Hyde-Smith,11458
+Hancock,U.S. Senate,,DEM,Scott Colom,4553
+Hancock,U.S. Senate,,IND,Ty Pinkins,754
+Harrison,U.S. House,4,IND,Carl Boyanton,1704
+Harrison,U.S. House,4,DEM,Jeffrey Hulum III,26427
+Harrison,U.S. House,4,REP,Mike Ezell,31746
+Harrison,U.S. Senate,,REP,Cindy Hyde-Smith,30046
+Harrison,U.S. Senate,,DEM,Scott Colom,28136
+Harrison,U.S. Senate,,IND,Ty Pinkins,1774
+Hinds,State House,70,IND,Imelda A. Brown,1823
+Hinds,State House,70,IND,James Lott III,2432
+Hinds,State House,70,IND,Marcus A. Cheatham,3427
+Hinds,U.S. House,2,IND,Bennie Foster,2410
+Hinds,U.S. House,2,DEM,Bennie G. Thompson,55618
+Hinds,U.S. House,2,REP,Ron Eller,11879
+Hinds,U.S. House,3,LIB,Erik Kiehle,156
+Hinds,U.S. House,3,DEM,Michael A. Chiaradio,5075
+Hinds,U.S. House,3,REP,Michael Guest,3883
+Hinds,U.S. Senate,,REP,Cindy Hyde-Smith,14925
+Hinds,U.S. Senate,,DEM,Scott Colom,63306
+Hinds,U.S. Senate,,IND,Ty Pinkins,997
+Holmes,U.S. House,2,IND,Bennie Foster,147
+Holmes,U.S. House,2,DEM,Bennie G. Thompson,5644
+Holmes,U.S. House,2,REP,Ron Eller,818
+Holmes,U.S. Senate,,REP,Cindy Hyde-Smith,848
+Holmes,U.S. Senate,,DEM,Scott Colom,5688
+Holmes,U.S. Senate,,IND,Ty Pinkins,82
+Humphreys,U.S. House,2,IND,Bennie Foster,84
+Humphreys,U.S. House,2,DEM,Bennie G. Thompson,2650
+Humphreys,U.S. House,2,REP,Ron Eller,678
+Humphreys,U.S. Senate,,REP,Cindy Hyde-Smith,705
+Humphreys,U.S. Senate,,DEM,Scott Colom,2680
+Humphreys,U.S. Senate,,IND,Ty Pinkins,45
+Issaquena,U.S. House,2,IND,Bennie Foster,10
+Issaquena,U.S. House,2,DEM,Bennie G. Thompson,239
+Issaquena,U.S. House,2,REP,Ron Eller,198
+Issaquena,U.S. Senate,,REP,Cindy Hyde-Smith,206
+Issaquena,U.S. Senate,,DEM,Scott Colom,224
+Issaquena,U.S. Senate,,IND,Ty Pinkins,23
+Itawamba,U.S. House,1,DEM,Cliff Johnson,1024
+Itawamba,U.S. House,1,LIB,Johnny Baucom,103
+Itawamba,U.S. House,1,REP,Trent Kelly,6348
+Itawamba,U.S. Senate,,REP,Cindy Hyde-Smith,6081
+Itawamba,U.S. Senate,,DEM,Scott Colom,1174
+Itawamba,U.S. Senate,,IND,Ty Pinkins,219
+Jackson,U.S. House,4,IND,Carl Boyanton,1157
+Jackson,U.S. House,4,DEM,Jeffrey Hulum III,14140
+Jackson,U.S. House,4,REP,Mike Ezell,22209
+Jackson,U.S. Senate,,REP,Cindy Hyde-Smith,20869
+Jackson,U.S. Senate,,DEM,Scott Colom,15702
+Jackson,U.S. Senate,,IND,Ty Pinkins,1034
+Jasper,U.S. House,3,LIB,Erik Kiehle,51
+Jasper,U.S. House,3,DEM,Michael A. Chiaradio,3383
+Jasper,U.S. House,3,REP,Michael Guest,2736
+Jasper,U.S. Senate,,REP,Cindy Hyde-Smith,2609
+Jasper,U.S. Senate,,DEM,Scott Colom,3488
+Jasper,U.S. Senate,,IND,Ty Pinkins,108
+Jeff Davis,U.S. House,3,LIB,Erik Kiehle,48
+Jeff Davis,U.S. House,3,DEM,Michael A. Chiaradio,2853
+Jeff Davis,U.S. House,3,REP,Michael Guest,1703
+Jeff Davis,U.S. Senate,,REP,Cindy Hyde-Smith,1553
+Jeff Davis,U.S. Senate,,DEM,Scott Colom,3002
+Jeff Davis,U.S. Senate,,IND,Ty Pinkins,83
+Jefferson,U.S. House,2,IND,Bennie Foster,54
+Jefferson,U.S. House,2,DEM,Bennie G. Thompson,2686
+Jefferson,U.S. House,2,REP,Ron Eller,344
+Jefferson,U.S. Senate,,REP,Cindy Hyde-Smith,366
+Jefferson,U.S. Senate,,DEM,Scott Colom,2695
+Jefferson,U.S. Senate,,IND,Ty Pinkins,30
+Jones,U.S. House,3,LIB,Erik Kiehle,44
+Jones,U.S. House,3,DEM,Michael A. Chiaradio,905
+Jones,U.S. House,3,REP,Michael Guest,1989
+Jones,U.S. House,4,IND,Carl Boyanton,413
+Jones,U.S. House,4,DEM,Jeffrey Hulum III,6048
+Jones,U.S. House,4,REP,Mike Ezell,11128
+Jones,U.S. Senate,,REP,Cindy Hyde-Smith,12282
+Jones,U.S. Senate,,DEM,Scott Colom,7576
+Jones,U.S. Senate,,IND,Ty Pinkins,677
+Kemper,U.S. House,3,LIB,Erik Kiehle,35
+Kemper,U.S. House,3,DEM,Michael A. Chiaradio,2229
+Kemper,U.S. House,3,REP,Michael Guest,1256
+Kemper,U.S. Senate,,REP,Cindy Hyde-Smith,1153
+Kemper,U.S. Senate,,DEM,Scott Colom,2360
+Kemper,U.S. Senate,,IND,Ty Pinkins,39
+Lafayette,U.S. House,1,DEM,Cliff Johnson,8245
+Lafayette,U.S. House,1,LIB,Johnny Baucom,215
+Lafayette,U.S. House,1,REP,Trent Kelly,8792
+Lafayette,U.S. Senate,,REP,Cindy Hyde-Smith,8335
+Lafayette,U.S. Senate,,DEM,Scott Colom,8549
+Lafayette,U.S. Senate,,IND,Ty Pinkins,373
+Lamar,U.S. House,4,IND,Carl Boyanton,545
+Lamar,U.S. House,4,DEM,Jeffrey Hulum III,6936
+Lamar,U.S. House,4,REP,Mike Ezell,13859
+Lamar,U.S. Senate,,REP,Cindy Hyde-Smith,13100
+Lamar,U.S. Senate,,DEM,Scott Colom,7664
+Lamar,U.S. Senate,,IND,Ty Pinkins,633
+Lauderdale,U.S. House,3,LIB,Erik Kiehle,232
+Lauderdale,U.S. House,3,DEM,Michael A. Chiaradio,10260
+Lauderdale,U.S. House,3,REP,Michael Guest,11974
+Lauderdale,U.S. Senate,,REP,Cindy Hyde-Smith,11131
+Lauderdale,U.S. Senate,,DEM,Scott Colom,10965
+Lauderdale,U.S. Senate,,IND,Ty Pinkins,476
+Lawrence,U.S. House,3,LIB,Erik Kiehle,61
+Lawrence,U.S. House,3,DEM,Michael A. Chiaradio,1745
+Lawrence,U.S. House,3,REP,Michael Guest,2882
+Lawrence,U.S. Senate,,REP,Cindy Hyde-Smith,2768
+Lawrence,U.S. Senate,,DEM,Scott Colom,1877
+Lawrence,U.S. Senate,,IND,Ty Pinkins,75
+Leake,U.S. House,2,IND,Bennie Foster,143
+Leake,U.S. House,2,DEM,Bennie G. Thompson,3075
+Leake,U.S. House,2,REP,Ron Eller,3366
+Leake,U.S. Senate,,REP,Cindy Hyde-Smith,3367
+Leake,U.S. Senate,,DEM,Scott Colom,3134
+Leake,U.S. Senate,,IND,Ty Pinkins,92
+Lee,U.S. House,1,DEM,Cliff Johnson,9762
+Lee,U.S. House,1,LIB,Johnny Baucom,339
+Lee,U.S. House,1,REP,Trent Kelly,15631
+Lee,U.S. Senate,,REP,Cindy Hyde-Smith,14772
+Lee,U.S. Senate,,DEM,Scott Colom,10524
+Lee,U.S. Senate,,IND,Ty Pinkins,505
+Leflore,U.S. House,2,IND,Bennie Foster,142
+Leflore,U.S. House,2,DEM,Bennie G. Thompson,6283
+Leflore,U.S. House,2,REP,Ron Eller,1973
+Leflore,U.S. Senate,,REP,Cindy Hyde-Smith,1987
+Leflore,U.S. Senate,,DEM,Scott Colom,6317
+Leflore,U.S. Senate,,IND,Ty Pinkins,98
+Lincoln,U.S. House,3,LIB,Erik Kiehle,131
+Lincoln,U.S. House,3,DEM,Michael A. Chiaradio,4026
+Lincoln,U.S. House,3,REP,Michael Guest,8390
+Lincoln,U.S. Senate,,REP,Cindy Hyde-Smith,8067
+Lincoln,U.S. Senate,,DEM,Scott Colom,4382
+Lincoln,U.S. Senate,,IND,Ty Pinkins,146
+Lowndes,U.S. House,1,DEM,Cliff Johnson,11775
+Lowndes,U.S. House,1,LIB,Johnny Baucom,274
+Lowndes,U.S. House,1,REP,Trent Kelly,9503
+Lowndes,U.S. Senate,,REP,Cindy Hyde-Smith,9008
+Lowndes,U.S. Senate,,DEM,Scott Colom,12568
+Lowndes,U.S. Senate,,IND,Ty Pinkins,243
+Madison,U.S. House,2,IND,Bennie Foster,183
+Madison,U.S. House,2,DEM,Bennie G. Thompson,7748
+Madison,U.S. House,2,REP,Ron Eller,1981
+Madison,U.S. House,3,LIB,Erik Kiehle,489
+Madison,U.S. House,3,DEM,Michael A. Chiaradio,13566
+Madison,U.S. House,3,REP,Michael Guest,22633
+Madison,U.S. Senate,,REP,Cindy Hyde-Smith,22787
+Madison,U.S. Senate,,DEM,Scott Colom,23258
+Madison,U.S. Senate,,IND,Ty Pinkins,704
+Marion,U.S. House,3,LIB,Erik Kiehle,136
+Marion,U.S. House,3,DEM,Michael A. Chiaradio,3037
+Marion,U.S. House,3,REP,Michael Guest,5348
+Marion,U.S. Senate,,REP,Cindy Hyde-Smith,5053
+Marion,U.S. Senate,,DEM,Scott Colom,3265
+Marion,U.S. Senate,,IND,Ty Pinkins,239
+Marshall,U.S. House,1,DEM,Cliff Johnson,6610
+Marshall,U.S. House,1,LIB,Johnny Baucom,173
+Marshall,U.S. House,1,REP,Trent Kelly,4976
+Marshall,U.S. Senate,,REP,Cindy Hyde-Smith,4807
+Marshall,U.S. Senate,,DEM,Scott Colom,6766
+Marshall,U.S. Senate,,IND,Ty Pinkins,222
+Monroe,U.S. House,1,DEM,Cliff Johnson,5202
+Monroe,U.S. House,1,LIB,Johnny Baucom,151
+Monroe,U.S. House,1,REP,Trent Kelly,7438
+Monroe,U.S. Senate,,REP,Cindy Hyde-Smith,7183
+Monroe,U.S. Senate,,DEM,Scott Colom,5484
+Monroe,U.S. Senate,,IND,Ty Pinkins,175
+Montgomery,U.S. House,2,IND,Bennie Foster,72
+Montgomery,U.S. House,2,DEM,Bennie G. Thompson,1768
+Montgomery,U.S. House,2,REP,Ron Eller,1786
+Montgomery,U.S. Senate,,REP,Cindy Hyde-Smith,1796
+Montgomery,U.S. Senate,,DEM,Scott Colom,1805
+Montgomery,U.S. Senate,,IND,Ty Pinkins,48
+Neshoba,U.S. House,3,LIB,Erik Kiehle,76
+Neshoba,U.S. House,3,DEM,Michael A. Chiaradio,2620
+Neshoba,U.S. House,3,REP,Michael Guest,5451
+Neshoba,U.S. Senate,,REP,Cindy Hyde-Smith,5150
+Neshoba,U.S. Senate,,DEM,Scott Colom,2881
+Neshoba,U.S. Senate,,IND,Ty Pinkins,138
+Newton,U.S. House,3,LIB,Erik Kiehle,64
+Newton,U.S. House,3,DEM,Michael A. Chiaradio,2395
+Newton,U.S. House,3,REP,Michael Guest,4503
+Newton,U.S. Senate,,REP,Cindy Hyde-Smith,4253
+Newton,U.S. Senate,,DEM,Scott Colom,2603
+Newton,U.S. Senate,,IND,Ty Pinkins,134
+Noxubee,U.S. House,3,LIB,Erik Kiehle,44
+Noxubee,U.S. House,3,DEM,Michael A. Chiaradio,3196
+Noxubee,U.S. House,3,REP,Michael Guest,933
+Noxubee,U.S. Senate,,REP,Cindy Hyde-Smith,794
+Noxubee,U.S. Senate,,DEM,Scott Colom,3527
+Noxubee,U.S. Senate,,IND,Ty Pinkins,27
+Oktibbeha,U.S. House,1,DEM,Cliff Johnson,337
+Oktibbeha,U.S. House,1,LIB,Johnny Baucom,20
+Oktibbeha,U.S. House,1,REP,Trent Kelly,799
+Oktibbeha,U.S. House,3,LIB,Erik Kiehle,154
+Oktibbeha,U.S. House,3,DEM,Michael A. Chiaradio,8343
+Oktibbeha,U.S. House,3,REP,Michael Guest,5889
+Oktibbeha,U.S. Senate,,REP,Cindy Hyde-Smith,6008
+Oktibbeha,U.S. Senate,,DEM,Scott Colom,9539
+Oktibbeha,U.S. Senate,,IND,Ty Pinkins,179
+Panola,U.S. House,2,IND,Bennie Foster,210
+Panola,U.S. House,2,DEM,Bennie G. Thompson,6346
+Panola,U.S. House,2,REP,Ron Eller,4990
+Panola,U.S. Senate,,REP,Cindy Hyde-Smith,4909
+Panola,U.S. Senate,,DEM,Scott Colom,6421
+Panola,U.S. Senate,,IND,Ty Pinkins,238
+Pearl River,U.S. House,4,IND,Carl Boyanton,677
+Pearl River,U.S. House,4,DEM,Jeffrey Hulum III,3713
+Pearl River,U.S. House,4,REP,Mike Ezell,12485
+Pearl River,U.S. Senate,,REP,Cindy Hyde-Smith,12080
+Pearl River,U.S. Senate,,DEM,Scott Colom,4115
+Pearl River,U.S. Senate,,IND,Ty Pinkins,685
+Perry,U.S. House,4,IND,Carl Boyanton,88
+Perry,U.S. House,4,DEM,Jeffrey Hulum III,970
+Perry,U.S. House,4,REP,Mike Ezell,2759
+Perry,U.S. Senate,,REP,Cindy Hyde-Smith,2553
+Perry,U.S. Senate,,DEM,Scott Colom,1113
+Perry,U.S. Senate,,IND,Ty Pinkins,155
+Pike,U.S. House,3,LIB,Erik Kiehle,125
+Pike,U.S. House,3,DEM,Michael A. Chiaradio,7159
+Pike,U.S. House,3,REP,Michael Guest,5545
+Pike,U.S. Senate,,REP,Cindy Hyde-Smith,5209
+Pike,U.S. Senate,,DEM,Scott Colom,7494
+Pike,U.S. Senate,,IND,Ty Pinkins,199
+Pontotoc,U.S. House,1,DEM,Cliff Johnson,2395
+Pontotoc,U.S. House,1,LIB,Johnny Baucom,134
+Pontotoc,U.S. House,1,REP,Trent Kelly,7872
+Pontotoc,U.S. Senate,,REP,Cindy Hyde-Smith,7504
+Pontotoc,U.S. Senate,,DEM,Scott Colom,2664
+Pontotoc,U.S. Senate,,IND,Ty Pinkins,242
+Prentiss,U.S. House,1,DEM,Cliff Johnson,1676
+Prentiss,U.S. House,1,LIB,Johnny Baucom,87
+Prentiss,U.S. House,1,REP,Trent Kelly,5673
+Prentiss,U.S. Senate,,REP,Cindy Hyde-Smith,5381
+Prentiss,U.S. Senate,,DEM,Scott Colom,1888
+Prentiss,U.S. Senate,,IND,Ty Pinkins,177
+Quitman,U.S. House,2,IND,Bennie Foster,59
+Quitman,U.S. House,2,DEM,Bennie G. Thompson,1457
+Quitman,U.S. House,2,REP,Ron Eller,427
+Quitman,U.S. Senate,,REP,Cindy Hyde-Smith,442
+Quitman,U.S. Senate,,DEM,Scott Colom,1476
+Quitman,U.S. Senate,,IND,Ty Pinkins,25
+Rankin,State House,77,IND,Christopher 'Chris' Dunn,710
+Rankin,State House,77,IND,Craig T. Williams,527
+Rankin,State House,77,IND,Dianne McNair Gaddis,322
+Rankin,State House,77,IND,Melissa C. Sullivan,736
+Rankin,U.S. House,3,LIB,Erik Kiehle,881
+Rankin,U.S. House,3,DEM,Michael A. Chiaradio,16883
+Rankin,U.S. House,3,REP,Michael Guest,34684
+Rankin,U.S. Senate,,REP,Cindy Hyde-Smith,32269
+Rankin,U.S. Senate,,DEM,Scott Colom,19152
+Rankin,U.S. Senate,,IND,Ty Pinkins,1191
+Scott,U.S. House,3,LIB,Erik Kiehle,78
+Scott,U.S. House,3,DEM,Michael A. Chiaradio,3611
+Scott,U.S. House,3,REP,Michael Guest,4174
+Scott,U.S. Senate,,REP,Cindy Hyde-Smith,3943
+Scott,U.S. Senate,,DEM,Scott Colom,3831
+Scott,U.S. Senate,,IND,Ty Pinkins,130
+Sharkey,U.S. House,2,IND,Bennie Foster,37
+Sharkey,U.S. House,2,DEM,Bennie G. Thompson,1156
+Sharkey,U.S. House,2,REP,Ron Eller,407
+Sharkey,U.S. Senate,,REP,Cindy Hyde-Smith,417
+Sharkey,U.S. Senate,,DEM,Scott Colom,1009
+Sharkey,U.S. Senate,,IND,Ty Pinkins,178
+Simpson,State House,77,IND,Christopher 'Chris' Dunn,2048
+Simpson,State House,77,IND,Craig T. Williams,225
+Simpson,State House,77,IND,Dianne McNair Gaddis,1176
+Simpson,State House,77,IND,Melissa C. Sullivan,2628
+Simpson,U.S. House,3,LIB,Erik Kiehle,104
+Simpson,U.S. House,3,DEM,Michael A. Chiaradio,3137
+Simpson,U.S. House,3,REP,Michael Guest,5287
+Simpson,U.S. Senate,,REP,Cindy Hyde-Smith,4979
+Simpson,U.S. Senate,,DEM,Scott Colom,3403
+Simpson,U.S. Senate,,IND,Ty Pinkins,168
+Smith,U.S. House,3,LIB,Erik Kiehle,69
+Smith,U.S. House,3,DEM,Michael A. Chiaradio,1351
+Smith,U.S. House,3,REP,Michael Guest,4076
+Smith,U.S. Senate,,REP,Cindy Hyde-Smith,3869
+Smith,U.S. Senate,,DEM,Scott Colom,1509
+Smith,U.S. Senate,,IND,Ty Pinkins,130
+Stone,U.S. House,4,IND,Carl Boyanton,191
+Stone,U.S. House,4,DEM,Jeffrey Hulum III,1431
+Stone,U.S. House,4,REP,Mike Ezell,3981
+Stone,U.S. Senate,,REP,Cindy Hyde-Smith,3790
+Stone,U.S. Senate,,DEM,Scott Colom,1624
+Stone,U.S. Senate,,IND,Ty Pinkins,187
+Sunflower,U.S. House,2,IND,Bennie Foster,129
+Sunflower,U.S. House,2,DEM,Bennie G. Thompson,5536
+Sunflower,U.S. House,2,REP,Ron Eller,1556
+Sunflower,U.S. Senate,,REP,Cindy Hyde-Smith,1672
+Sunflower,U.S. Senate,,DEM,Scott Colom,5488
+Sunflower,U.S. Senate,,IND,Ty Pinkins,83
+Tallahatchie,U.S. House,2,IND,Bennie Foster,65
+Tallahatchie,U.S. House,2,DEM,Bennie G. Thompson,2833
+Tallahatchie,U.S. House,2,REP,Ron Eller,1479
+Tallahatchie,U.S. Senate,,REP,Cindy Hyde-Smith,1510
+Tallahatchie,U.S. Senate,,DEM,Scott Colom,2808
+Tallahatchie,U.S. Senate,,IND,Ty Pinkins,65
+Tate,U.S. House,1,DEM,Cliff Johnson,3608
+Tate,U.S. House,1,LIB,Johnny Baucom,131
+Tate,U.S. House,1,REP,Trent Kelly,5675
+Tate,U.S. Senate,,REP,Cindy Hyde-Smith,5484
+Tate,U.S. Senate,,DEM,Scott Colom,3722
+Tate,U.S. Senate,,IND,Ty Pinkins,227
+Tippah,U.S. House,1,DEM,Cliff Johnson,1683
+Tippah,U.S. House,1,LIB,Johnny Baucom,93
+Tippah,U.S. House,1,REP,Trent Kelly,5659
+Tippah,U.S. Senate,,REP,Cindy Hyde-Smith,5411
+Tippah,U.S. Senate,,DEM,Scott Colom,1865
+Tippah,U.S. Senate,,IND,Ty Pinkins,171
+Tishomingo,U.S. House,1,DEM,Cliff Johnson,945
+Tishomingo,U.S. House,1,LIB,Johnny Baucom,101
+Tishomingo,U.S. House,1,REP,Trent Kelly,5341
+Tishomingo,U.S. Senate,,REP,Cindy Hyde-Smith,5144
+Tishomingo,U.S. Senate,,DEM,Scott Colom,1054
+Tishomingo,U.S. Senate,,IND,Ty Pinkins,191
+Tunica,U.S. House,2,IND,Bennie Foster,62
+Tunica,U.S. House,2,DEM,Bennie G. Thompson,1788
+Tunica,U.S. House,2,REP,Ron Eller,527
+Tunica,U.S. Senate,,REP,Cindy Hyde-Smith,546
+Tunica,U.S. Senate,,DEM,Scott Colom,1799
+Tunica,U.S. Senate,,IND,Ty Pinkins,40
+Union,U.S. House,1,DEM,Cliff Johnson,1834
+Union,U.S. House,1,LIB,Johnny Baucom,126
+Union,U.S. House,1,REP,Trent Kelly,7056
+Union,U.S. Senate,,REP,Cindy Hyde-Smith,6761
+Union,U.S. Senate,,DEM,Scott Colom,2055
+Union,U.S. Senate,,IND,Ty Pinkins,200
+Walthall,U.S. House,3,LIB,Erik Kiehle,47
+Walthall,U.S. House,3,DEM,Michael A. Chiaradio,2237
+Walthall,U.S. House,3,REP,Michael Guest,2987
+Walthall,U.S. Senate,,REP,Cindy Hyde-Smith,2810
+Walthall,U.S. Senate,,DEM,Scott Colom,2398
+Walthall,U.S. Senate,,IND,Ty Pinkins,88
+Warren,U.S. House,2,IND,Bennie Foster,412
+Warren,U.S. House,2,DEM,Bennie G. Thompson,8309
+Warren,U.S. House,2,REP,Ron Eller,6519
+Warren,U.S. Senate,,REP,Cindy Hyde-Smith,6272
+Warren,U.S. Senate,,DEM,Scott Colom,8576
+Warren,U.S. Senate,,IND,Ty Pinkins,393
+Washington,U.S. House,2,IND,Bennie Foster,276
+Washington,U.S. House,2,DEM,Bennie G. Thompson,8962
+Washington,U.S. House,2,REP,Ron Eller,2425
+Washington,U.S. Senate,,REP,Cindy Hyde-Smith,2425
+Washington,U.S. Senate,,DEM,Scott Colom,9073
+Washington,U.S. Senate,,IND,Ty Pinkins,171
+Wayne,U.S. House,4,IND,Carl Boyanton,126
+Wayne,U.S. House,4,DEM,Jeffrey Hulum III,2871
+Wayne,U.S. House,4,REP,Mike Ezell,4062
+Wayne,U.S. Senate,,REP,Cindy Hyde-Smith,3774
+Wayne,U.S. Senate,,DEM,Scott Colom,3117
+Wayne,U.S. Senate,,IND,Ty Pinkins,182
+Webster,U.S. House,1,DEM,Cliff Johnson,874
+Webster,U.S. House,1,LIB,Johnny Baucom,54
+Webster,U.S. House,1,REP,Trent Kelly,2958
+Webster,U.S. Senate,,REP,Cindy Hyde-Smith,2853
+Webster,U.S. Senate,,DEM,Scott Colom,957
+Webster,U.S. Senate,,IND,Ty Pinkins,82
+Wilkinson,U.S. House,2,IND,Bennie Foster,36
+Wilkinson,U.S. House,2,DEM,Bennie G. Thompson,1944
+Wilkinson,U.S. House,2,REP,Ron Eller,785
+Wilkinson,U.S. Senate,,REP,Cindy Hyde-Smith,813
+Wilkinson,U.S. Senate,,DEM,Scott Colom,1941
+Wilkinson,U.S. Senate,,IND,Ty Pinkins,23
+Winston,U.S. House,3,LIB,Erik Kiehle,56
+Winston,U.S. House,3,DEM,Michael A. Chiaradio,3567
+Winston,U.S. House,3,REP,Michael Guest,3634
+Winston,U.S. Senate,,REP,Cindy Hyde-Smith,3441
+Winston,U.S. Senate,,DEM,Scott Colom,3761
+Winston,U.S. Senate,,IND,Ty Pinkins,81
+Yalobusha,U.S. House,2,IND,Bennie Foster,114
+Yalobusha,U.S. House,2,DEM,Bennie G. Thompson,2349
+Yalobusha,U.S. House,2,REP,Ron Eller,2334
+Yalobusha,U.S. Senate,,REP,Cindy Hyde-Smith,2297
+Yalobusha,U.S. Senate,,DEM,Scott Colom,2389
+Yalobusha,U.S. Senate,,IND,Ty Pinkins,128
+Yazoo,U.S. House,2,IND,Bennie Foster,150
+Yazoo,U.S. House,2,DEM,Bennie G. Thompson,4414
+Yazoo,U.S. House,2,REP,Ron Eller,3006
+Yazoo,U.S. Senate,,REP,Cindy Hyde-Smith,3005
+Yazoo,U.S. Senate,,DEM,Scott Colom,4482
+Yazoo,U.S. Senate,,IND,Ty Pinkins,95
