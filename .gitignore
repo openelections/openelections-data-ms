@@ -3,3 +3,4 @@ __pycache__/
 cache/
 recap_pdfs/
 .paddleocr_token
+precincts/.journal.jsonl

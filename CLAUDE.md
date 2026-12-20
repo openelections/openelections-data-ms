@@ -71,3 +71,13 @@ Verification tools: `verify_2026.py` / `verify_2024.py` (per-county: extracted s
 - Scans have per-PDF rotation quirks (a few are pre-rotated 180° opposite the rest) — auto-detect or visually confirm orientation before extracting.
 - Where a crosstab cell is typo'd, its TOTAL is consistently wrong too, so internal TOTAL reconciliation cannot catch typo'd cells — only an independent source (precinct data, another document) can. Conversely, a printed TOTAL that *matches* an official value proves the crosstab right even when precinct sums disagree.
 - Discrepancy investigation results are written up as `YYYYMMDD-*-discrepancies.md` reports alongside the data (see `2019/`) rather than left in conversation history; source-fidelity convention is to keep the certified crosstab's printed value (even when demonstrably a typo) unless a corrected value has a real source.
+## Precinct-name standardization (human-reviewed, never automatic)
+
+Precinct names drift across elections within a county (typos, `Biloxi # 1` vs `Biloxi #1`). Nothing is merged automatically:
+
+1. `uv run python src/precinct_inventory.py --check-counties` — report non-canonical `county` column values (many files have precinct names in the county column; county is taken from the filename instead).
+2. `uv run python src/precinct_inventory.py` — writes `precincts/inventory.csv`.
+3. `uv run python src/precinct_dashboard.py` → http://localhost:8765 — review candidate pairs per county (Tier A formatting-only, B likely typo, C weak). Decisions go to `precincts/crosswalk.csv` and `precincts/distinct_pairs.csv`.
+4. `uv run python src/apply_precinct_crosswalk.py --county X [--write]` — dry run by default; only the `precinct` field of merged names changes; gates refuse files that would change row counts or create duplicate keys.
+
+Hard rules: names with different digits or split suffixes (`H06` vs `H24`) are never paired, and names that report the same candidates in one election are two real precincts. Keep PRs scoped to one or a few counties.
