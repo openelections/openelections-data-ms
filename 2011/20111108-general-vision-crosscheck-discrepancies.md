@@ -1,0 +1,51 @@
+# 2011 General Election — precinct-level vision crosscheck discrepancies
+
+Cross-check of `20111108__ms__general__precinct.csv` against per-county "Official
+Recapitulation" PDFs in `~/code/openelections-sources-ms/2011/general/`, using direct
+vision transcription of rendered pages (200 dpi, no OCR). Six counties fully parsed:
+Issaquena, Sharkey, Franklin, Benton, Calhoun, Wilkinson. Every tracked race in each
+county (statewide offices, State Senate/House, Measures 26/27/31) was transcribed and
+reconciled against the PDFs' own printed TOTAL columns; all county-level sums matched.
+
+Two one-vote errors were found in the consolidated file and corrected (see below).
+A third, larger defect — the missing State Treasurer race for 40 counties — is
+documented but not yet repairable from data in hand.
+
+## Corrected in this pass
+
+| County | precinct | race | was | now (per PDF) | Evidence |
+|---|---|---|---|---|---|
+| Franklin | Roxie | Measure 27 (Voter ID), No | 164 | **165** | Recap cells; printed county TOTAL 1,100 only reconciles with 165 |
+| Calhoun | Bruce # 3 | Measure 27 (Voter ID), No | 272 | **273** | Recap cells; printed county TOTAL 1,952 requires 273; Bruce # 3 ballot turnout ties at 946 across all three measures with 273 |
+
+After both fixes, Franklin Measure 27 No sums to 1,100 and Calhoun Measure 27 No sums
+to 1,952, matching the recaps' printed TOTALs, and all six crosschecked counties
+reconcile cell-for-cell (948 vision-transcribed rows).
+
+## Outstanding: State Treasurer missing for 40 counties
+
+The consolidated file contains **no State Treasurer rows for the 40 counties**
+alphabetically from Lafayette through Yazoo (859 precincts × 3 candidates = 2,577 rows;
+countywide totals from the recaps for the two counties parsed so far: Sharkey —
+Fitch 801 / Moran 1,031 / O'Hara 110; Wilkinson —
+Fitch 1,050 / Moran 1,703 / O'Hara 155). Recovers of the remaining 38 counties require
+parsing those counties' recap PDFs (batch OCR/Vision task).
+
+Crosschecked counties outside the missing block (Issaquena, Franklin, Benton — all
+pre-Lafayette) have Treasurer rows present.
+
+## Notes for future 2011 work
+
+- Calhoun's measures page is **handwritten** (clerk-filled YES/NO/TOTAL cells) and
+  contains its own internal errors: per-precinct ballot totals do not tie across the
+  three measures for Calhoun City # 1, Calhoun City 4, Derma # 5, and Vardaman. Where
+  the sheet's printed TOTAL and cells contradict each other, the TOTAL was followed
+  (Measure 31 Yes @ Calhoun City # 1: cell reads "390" but the printed TOTAL 4,380
+  requires 370; the file's 370 stands). The sheet could not arbitrate its own typo'd
+  cells everywhere.
+- Wilkinson's recap includes a circuit-court petition/order: GEMS never transferred
+  the three initiative results, so the election was reopened and re-certified Dec. 8,
+  2011. The recap's measure pages are the amended results (Measure 31 Yes countywide
+  1,660, not the 1,650 stated in the petition). File values match the amended results.
+- PSC, Transportation Commissioner, District Attorney and county/local offices are
+  intentionally excluded from the consolidated file per repo scope.
