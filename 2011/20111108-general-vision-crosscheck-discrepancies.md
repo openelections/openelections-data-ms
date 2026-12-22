@@ -22,17 +22,23 @@ After both fixes, Franklin Measure 27 No sums to 1,100 and Calhoun Measure 27 No
 to 1,952, matching the recaps' printed TOTALs, and all six crosschecked counties
 reconcile cell-for-cell (948 vision-transcribed rows).
 
-## Outstanding: State Treasurer missing for 40 counties
+## Resolved: State Treasurer missing from the consolidated file
 
-The consolidated file contains **no State Treasurer rows for the 40 counties**
-alphabetically from Lafayette through Yazoo (859 precincts × 3 candidates = 2,577 rows;
-countywide totals from the recaps for the two counties parsed so far: Sharkey —
-Fitch 801 / Moran 1,031 / O'Hara 110; Wilkinson —
-Fitch 1,050 / Moran 1,703 / O'Hara 155). Recovers of the remaining 38 counties require
-parsing those counties' recap PDFs (batch OCR/Vision task).
+An initial scan found **no State Treasurer rows for the 40 counties** alphabetically
+from Lafayette through Yazoo (859 precincts × 3 candidates = 2,577 rows) in
+`20111108__ms__general__precinct.csv`. The per-county files under `2011/counties/`
+turned out to be **more complete than the consolidated file** — all 82 counties carry
+Treasurer rows there, and the Sharkey and Wilkinson blocks were verified cell-for-cell
+against the recaps by vision transcription (0 mismatches).
 
-Crosschecked counties outside the missing block (Issaquena, Franklin, Benton — all
-pre-Lafayette) have Treasurer rows present.
+Resolution: the two one-vote corrections and Over/Under Votes casing were applied to
+the per-county files (21 counties had lowercase labels — note Panola uses a
+party-before-candidate column order and quoted fields), and the consolidated file was
+backfilled with 2,577 Treasurer rows sourced from the per-county files. All 82 counties
+now carry Treasurer rows; every county block remains contiguous; no duplicate keys.
+The Treasurer values for the 38 not-yet-recap-verified counties come from the
+independently keyed per-county files and should be spot-checked against recaps when
+those counties are parsed.
 
 ## Notes for future 2011 work
 
