@@ -61,3 +61,18 @@ pairing, wrong race block, one-digit misreads), never to the committed data.
   1,660, not the 1,650 stated in the petition). File values match the amended results.
 - PSC, Transportation Commissioner, District Attorney and county/local offices are
   intentionally excluded from the consolidated file per repo scope.
+
+## Madison's Ridgeland Precinct 3 — source is X for the entire ballot (resolved, no numeric fix)
+
+Every race row for Madison's Ridgeland Precinct 3 carries a literal `x` vote (35 rows);
+its 12 measure rows were blank and have been set to `x` for consistency, in both the
+consolidated and per-county files. This is verified faithful to the source, not a
+keying gap: the Madison recap itself prints X for the precinct's entire column —
+statewide offices (recap page 2) and the measures (recap page 27) — even though
+statewide races have no districts, so it cannot be the out-of-district X convention.
+The recap's printed countywide TOTALs exclude the precinct and match the committed
+sums exactly (Governor 21,176/12,349; Treasurer 21,105/11,485/541; read from recap
+page 5). The 2008 general Madison recap shows the same all-X column, so this is a
+phantom precinct in the SEMS master — carried on the precinct list but reporting no
+ballots across elections. Values are retained as `x` per source fidelity; do not
+"fix" them to zeros or attempt to recover votes from other precincts.
