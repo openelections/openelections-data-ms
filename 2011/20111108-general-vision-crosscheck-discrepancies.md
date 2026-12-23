@@ -36,9 +36,15 @@ the per-county files (21 counties had lowercase labels — note Panola uses a
 party-before-candidate column order and quoted fields), and the consolidated file was
 backfilled with 2,577 Treasurer rows sourced from the per-county files. All 82 counties
 now carry Treasurer rows; every county block remains contiguous; no duplicate keys.
-The Treasurer values for the 38 not-yet-recap-verified counties come from the
-independently keyed per-county files and should be spot-checked against recaps when
-those counties are parsed.
+
+**County-total verification (Dec 2026, direct vision):** the countywide Treasurer
+TOTAL row (Fitch / Moran / O'Hara) was read from each of the 38 counties' recap PDFs
+and compared with the committed precinct sums — all 38 reconcile exactly (with the
+Sharkey and Wilkinson blocks already verified cell-for-cell, all 40 backfilled
+counties are confirmed at the county-total level; read from recap pages 2-6 varying
+by county, and from the SEMS precinct-by-precinct fax report for Quitman). Every
+apparent mismatch during the crosscheck traced to the reader (flipped-page row
+pairing, wrong race block, one-digit misreads), never to the committed data.
 
 ## Notes for future 2011 work
 
