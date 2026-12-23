@@ -64,11 +64,16 @@ city sites); the assignments and corrections are documented in each city's
   Shores, Smithville, Shaw, Shuqualak, Sledge, Prentiss, Renova, Sandersville,
   Friars Point, Crystal Springs, Ecru, Algoma, Crowder, Richland, Hickory Flat,
   Beaumont, Bolton, Lumberton (mayor/at-large rows).
-- Absentee/affidavit columns: Waynesboro emitted them as their own precinct rows
-  ("Absentee", "Affidavit"); Clarksdale's Absentee/Affidavit pools were EXCLUDED
-  from the CSV (every value documented in clarksdale.notes.md: e.g. Paden 1,488 +
-  78 + 3 = 1,569 printed). These two conventions coexist; harmonizing either way is
-  a small edit.
+- Absentee/affidavit votes are HARMONIZED: wherever a report prints method
+  columns (ABS/AFD, or absentee/affidavit sub-boxes), those votes are emitted as
+  their own countywide/special precinct rows, precinct = `(Absentee)` / `(Affidavit)`
+  (zero cells omitted), so each candidate's transcribed sum equals the printed
+  Total. Applied to Waynesboro (relabeled) and Clarksdale (its four precinct
+  groups' Box A-2 rows kept as precincts; the pooled Absentee/Affidavit values
+  added as `(Absentee)`/`(Affidavit)` rows per candidate — e.g. Paden 78 + 3,
+  completing 1,488 to the printed 1,569; all 14 values documented in
+  clarksdale.notes.md). Richland's rows already carry printed totals including its
+  absentee/election-day split (split preserved in notes).
 - Write-in candidates kept as printed rows when the report prints a number for them.
 - Handwritten "Total" columns are never emitted as data rows; they were used for
   reconciliation. Where printed totals are absent, per-city notes document what
