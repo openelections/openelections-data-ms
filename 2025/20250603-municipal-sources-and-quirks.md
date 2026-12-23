@@ -104,3 +104,21 @@ not part of this report). Hattiesburg's vendor report splits its boxes by county
 suffix — its rows are split into the Forrest (32) and Lamar (7) files accordingly.
 Maben kept as Oktibbeha and Wesson as Copiah per the map (each straddles another
 county); Crenshaw kept as Panola (straddles Panola/Quitman). Flag if any are wrong.
+
+## Held-out write-in rows — zoom re-read findings (post-merge)
+Re-examining the full Marks table at high resolution confirms the write-in row
+cannot be attributed from the source: the clerk's grid prints race labels only on
+the Stanley Lang-Mayor and Timmy Jamison-At Large rows, plus one "Alderpersons"
+label spanning the six ward-candidate rows; the bare "Write-in" row (W1 6, W2 1,
+W3 5, W4 21; Total 33) spans all four wards, so it is a Mayor-or-at-large write-in
+line — ward races only draw votes in their own ward. The printed totals EXCLUDE
+the write-in line entirely (Lang 262 = 48+38+81+95; Jamison 243 = 44+36+72+91,
+both exact), so reconciliation cannot attribute it, and the clerk's Percentage
+column matches no consistent denominator (262/23.80% ≈ 1,101 vs the 842 vote sum)
+— unusable as a resolver. Same situation for Shaw's single Write In row (4 votes).
+Attribution would require the town clerks' write-in candidate affidavits or
+certified Statements of Canvas (Marks town hall / Quitman County circuit clerk;
+Shaw city hall / Bolivar County circuit clerk) or the SoS/DDHQ race-level detail
+(agent-blocked). Impact of withholding: 33 of ~842 counted votes in Marks and 4 in
+Shaw; no outcome changes under either attribution. Findings mirrored in the
+per-city notes (git-ignored cache/2025vision/extraction/{marks,shaw}.notes.md).
