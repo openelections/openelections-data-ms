@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-OpenElections converted election results for Mississippi — CSV data, not an application. There is no build or test suite to run locally; CI (`.github/workflows/data_tests.yml`) runs four data-quality tests (`duplicate_entries`, `file_format`, `missing_values`, `vote_breakdown_totals`) from the separate `openelections/openelections-data-tests` repo against only the CSV files changed in a PR.
+OpenElections converted election results for Mississippi — CSV data, not an application. There is no build or test suite to run locally; CI runs five data-quality tests (`duplicate_entries`, `file_format`, `missing_values`, `split_districts`, `vote_breakdown_totals`) from the separate `openelections/openelections-data-tests` repo: `data_tests.yml` (on push) runs them against all CSVs under four-digit year dirs, while `data_tests_changed_files.yml` (on PR) runs only when added CSVs exist and tests those added files.
 
 Source PDFs live in a sibling checkout, `~/code/openelections-sources-ms/`, not in this repo.
 
